@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1940d26e28889344b97ff4d83fb6b9d, type: 3}
+  m_Name: Frezzness
+  m_EditorClassIdentifier: 
+  itemName: Frezzness
+  anuncion: {fileID: 2172137688948494598, guid: 29fbe7921d8b2b44f9fe9eb12739420e,
+    type: 3}
+  houseButton: {fileID: 2118489511984106047, guid: 023a8fd4c91e797439796992dbcddfc3,
+    type: 3}
+  _housePrefab: {fileID: 5053162661838025401, guid: 764e03917c07afc48b338d1c769f57e9,
+    type: 3}
+  _DexEntryPrefab: {fileID: 6432049871655869525, guid: 1263b8c3116c9e347ab4e224832bf52e,
+    type: 3}
+  _model: {fileID: 4224940262033815972, guid: 275f3ba6cb4767340935841194dd34c9, type: 3}

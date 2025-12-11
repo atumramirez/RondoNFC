@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1940d26e28889344b97ff4d83fb6b9d, type: 3}
+  m_Name: Purple
+  m_EditorClassIdentifier: 
+  itemName: Purple
+  anuncion: {fileID: 2172137688948494598, guid: 624489fe2a794f044ae2092d9c7f9aa5,
+    type: 3}
+  houseButton: {fileID: 2118489511984106047, guid: 063a28720b5a1f240bfebd5a5f57793a,
+    type: 3}
+  _housePrefab: {fileID: 5053162661838025401, guid: b29919e8becf32a478301c56490f84c2,
+    type: 3}
+  _DexEntryPrefab: {fileID: 6432049871655869525, guid: 862c6fe83e01e7240914b4a5f8233de6,
+    type: 3}
+  _model: {fileID: 4224940262033815972, guid: 208dcff9f182d224f8d5c71b7c9ad528, type: 3}

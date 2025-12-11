@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1940d26e28889344b97ff4d83fb6b9d, type: 3}
+  m_Name: Orange
+  m_EditorClassIdentifier: 
+  itemName: Orange
+  anuncion: {fileID: 2172137688948494598, guid: 403653c745eaaa848b88f3e9be48d5b0,
+    type: 3}
+  houseButton: {fileID: 2118489511984106047, guid: a3f43e1e046f7914da961d155521453f,
+    type: 3}
+  _housePrefab: {fileID: 5053162661838025401, guid: 66317bcac13006d459efcfdfeccb5cf2,
+    type: 3}
+  _DexEntryPrefab: {fileID: 6432049871655869525, guid: 35a908768f68658418c282f89ab8d36b,
+    type: 3}
+  _model: {fileID: 4224940262033815972, guid: 2722b7f3279de874bb3b047c8d72b721, type: 3}

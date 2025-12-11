@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1940d26e28889344b97ff4d83fb6b9d, type: 3}
+  m_Name: Green
+  m_EditorClassIdentifier: 
+  itemName: Green
+  anuncion: {fileID: 2172137688948494598, guid: 5665870e28c337345a6f1b25e2ed6e83,
+    type: 3}
+  houseButton: {fileID: 2118489511984106047, guid: 5d2249215ab5e844abdad0d8aaaf1a39,
+    type: 3}
+  _housePrefab: {fileID: 5053162661838025401, guid: d44f11ba30d68554892bad4c34ece172,
+    type: 3}
+  _DexEntryPrefab: {fileID: 6432049871655869525, guid: 9620f44f3e6025d4ca7206a4e71115d7,
+    type: 3}
+  _model: {fileID: 4224940262033815972, guid: bed25b73a2f1a45409f98ce2cb34b237, type: 3}
